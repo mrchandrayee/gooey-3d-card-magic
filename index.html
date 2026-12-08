@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Gooey 3D animated cards with liquid blob hover effects using HTML CSS and JavaScript.">
+<title>Gooey 3D Card Magic</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero"><h1>GOOEY 3D<br><span>CARD</span> MAGIC</h1></header>
+
+  <section class="cards" aria-label="Animated gooey card examples">
+    <article class="card card-purple" data-tilt>
+      <div class="gooey" aria-hidden="true">
+        <i class="blob blob1"></i><i class="blob blob2"></i><i class="blob blob3"></i>
+      </div>
+      <div class="card-content">
+        <div class="top">
+          <div class="logo">G</div><span class="tag">Creative UI</span>
+        </div>
+        <div class="bottom">
+          <h2>Gooey Card</h2>
+          <p>Smooth purple liquid animation with immersive 3D hover interaction and premium glass feel.</p>
+          <button class="card-action" type="button">Explore</button>
+        </div>
+      </div>
+    </article>
+
+    <article class="card card-orange" data-tilt>
+      <div class="gooey" aria-hidden="true">
+        <i class="blob blob1"></i><i class="blob blob2"></i><i class="blob blob3"></i>
+      </div>
+      <div class="card-content">
+        <div class="top">
+          <div class="logo">X</div><span class="tag">Modern Motion</span>
+        </div>
+        <div class="bottom">
+          <h2>Liquid Hover</h2>
+          <p>Interactive orange gooey background with soft motion blur and futuristic floating animation.</p>
+          <button class="card-action" type="button">View More</button>
+        </div>
+      </div>
+    </article>
+  </section>
+
+  <section class="code-panels" aria-label="HTML and CSS code examples">
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span></header>
+      <pre><code>&lt;!-- CARD 1 --&gt;
+&lt;div class="card purple"&gt;
+  &lt;div class="gooey"&gt;
+    &lt;div class="blob blob1"&gt;&lt;/div&gt;
+    &lt;div class="blob blob2"&gt;&lt;/div&gt;
+    &lt;div class="blob blob3"&gt;&lt;/div&gt;
+  &lt;/div&gt;
+  &lt;div class="content"&gt;
+    &lt;div class="top"&gt;
+      &lt;div class="logo"&gt;G&lt;/div&gt;
+      &lt;div class="tag"&gt;Creative UI&lt;/div&gt;
+    &lt;/div&gt;
+    &lt;div class="bottom"&gt;
+      &lt;h2&gt;Gooey Card&lt;/h2&gt;
+      &lt;p&gt;Smooth purple liquid animation
+      with immersive 3D hover interaction.&lt;/p&gt;
+      &lt;button&gt;Explore&lt;/button&gt;
+    &lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;</code></pre>
+    </article>
+    <article class="code-panel">
+      <header><span class="dots"><i></i><i></i><i></i></span></header>
+      <pre><code>.card:hover .blob1 {
+  transform: translate(60px,60px)
+    scale(3);
+  border-radius: 42% 58% 63% 37% /
+    42% 40% 60% 58%;
+}
+.card:hover .blob2 {
+  transform: translate(50px,-50px);
+  border-radius: 61% 39% 36% 64% /
+    58% 61% 39% 42%;
+}
+.card:hover .blob3 {
+  transform: translate(-50%,-50%)
+    scale(2.8);
+  border-radius: 57% 43% 38% 62% /
+    45% 61% 39% 55%;
+}</code></pre>
+    </article>
+  </section>
+
+  <section class="comment-card-section">
+    <h2>COMMENT CARD</h2>
+    <article class="comment-card">
+      <div class="comment-blob"></div>
+      <div class="comment-content">
+        <div class="top"><div class="logo">G</div><span class="tag">Creative UI</span></div>
+        <div class="bottom">
+          <h3>Gooey Card</h3>
+          <p>Smooth purple liquid animation with immersive 3D hover interaction and premium glass feel.</p>
+          <button class="card-action" type="button">Explore</button>
+        </div>
+      </div>
+    </article>
+    <p class="follow">FOLLOW FOR MORE<br>CSS MAGIC</p>
+    <a class="subscribe" href="https://www.youtube.com/" target="_blank" rel="noreferrer"><span>▶</span> SUBSCRIBE</a>
+  </section>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
